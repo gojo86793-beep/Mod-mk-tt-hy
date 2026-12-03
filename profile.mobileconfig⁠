@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Device & Identifiers Info:
+		Serial: G6TXK3UXKPH3
+		Model: MT522KH/A
+		iOS Version: 18.7.10
+		MAC 1: C0:A6:00:6E:94:49
+		MAC 2: C0:A6:00:5E:9F:3E
+		ID/ICCID 1: 89049032004008882600009541372872
+		IMEI (formatted): 35 728109 391518 4
+		IMEI: 35728109391518
+		ICCID/SIM ID: 8985506082376093481
+		EID/Key: 042D4F63144D80018259128565948073FF4A39A9136EC1D2
+	-->
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>UDP</string>
+				<key>ServerAddresses</key>
+				<array>
+					<string>76.76.10.0</string>
+					<string>76.76.2.0</string>
+				</array>
+			</dict>
+			<key>PayloadDescription</key>
+			<string>DNS: 76.76.10.0, 76.76.2.0 | SN: G6TXK3UXKPH3 | Model: MT522KH/A | iOS: 18.7.10 | MAC: C0:A6:00:6E:94:49, C0:A6:00:5E:9F:3E | IMEI: 35728109391518 (35 728109 391518 4) | ID1: 89049032004008882600009541372872 | ID2: 8985506082376093481 | EID: 042D4F63144D80018259128565948073FF4A39A9136EC1D2</string>
+			<key>PayloadDisplayName</key>
+			<string>Custom DNS - G6TXK3UXKPH3</string>
+			<key>PayloadIdentifier</key>
+			<string>com.custom.dns.G6TXK3UXKPH3</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>A1B2C3D4-E5F6-4789-8ABC-DEF012345678</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>PayloadContent</key>
+			<data>
+MIIDGjCCAgKgAwIBAgIUFefiqz3FnV2d9NtWntvVOx1Sa/AwDQYJKoZIhvcNAQEL
+BQAwFDESMBAGA1UEAwwJUmVtb3RlaU9TMB4XDTI2MDcyNDIyMDIyN1oXDTM2MDcy
+MTIyMDIyN1owFDESMBAGA1UEAwwJUmVtb3RlaU9TMIIBIjANBgkqhkiG9w0BAQEF
+AAOCAQ8AMIIBCgKCAQEAwElOttuGmuE7BVNZgN3SoOamKVxLvC0vsGXSZ3hctuNM
+8Ox3Dp1CTxmcyggE1e8gcxNJLMRh+LoSioXYKlpR2F+5MSbG4J8zObA3VVCg0pUf
+EMna3xt2DFtNd32KlFJDnIx1YJq0hpTk4Ks03GhP4XVuTTm4Ir2a7l8yCWb4+7hG
+rl8s8CIVJ9hSx7vFbpzaYUIZGWlWyaVwvIQjaLpMmaFRuwKpSeeEJfKepH0cuXft
+ZFxTFoWC2YYOaxFEhl9b18js0W32+amkJnp9UDvepMe15t14QJsU5uZorfuZ18SM
+qwV1E5WgYGxznPYPzNu1z+DLnHz+m+mpCI6R6WMsywIDAQABo2QwYjAdBgNVHQ4E
+FgQUQM8Wds2iAl6LfiEN8Rptk9vIPh8wHwYDVR0jBBgwFoAUQM8Wds2iAl6LfiEN
+8Rptk9vIPh8wDwYDVR0TAQH/BAUwAwEB/zAPBgNVHREECDAGhwRVH+ftMA0GCSqG
+SIb3DQEBCwUAA4IBAQCEeJPQ/RQ/f2NCxweYOh3uN/LNqcTJEjNFd9mkbIuBckTj
+fOV/7PnpikGEzsP2Y3Ov4le83bfBqYIXYHT1+uqKNHggXPGW7WI+oOqTAD694NEi
+hJm1YSgbaTWWiQ1DmYr0HEl6wV9K9dFbvTJX0f+71wYJXSLXEQrlXJu6fTgVVVlu
+kZXbkF25mja9zfiQbNrLF94BTorvGQ/kDWLPWUmAspQEXZ/tlSHIr4d1uq4VmRUb
+3QbO7dwxSkl7ftIQvp/Q5VHZFh0MH2N58+AmcMBKEIvfLWtop8naQ+dttCTsRSS+
+ocnKCmJVGyE07da+61Y0gLcyXTD+vqZLhQDSQU16
+			</data>
+			<key>PayloadDisplayName</key>
+			<string>RemoteiOS</string>
+			<key>PayloadCertificateFileName</key>
+			<string>RemoteiOS.cer</string>
+			<key>PayloadIdentifier</key>
+			<string>com.remoteios.vpn.cert</string>
+			<key>PayloadType</key>
+			<string>com.apple.security.root</string>
+			<key>PayloadUUID</key>
+			<string>H8I9J0K1-L2M3-N4O5-P6Q7-R8S9T0U1V2W3</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDisplayName</key>
+	<string>G6TXK3UXKPH3 (MT522KH/A - iOS 18.7.10)</string>
+	<key>PayloadIdentifier</key>
+	<string>com.custom.profile.G6TXK3UXKPH3</string>
+	<key>PayloadOrganization</key>
+	<string>Custom iOS Config</string>
+	<key>PayloadDescription</key>
+	<string>DNS: 76.76.10.0, 76.76.2.0 | Serial: G6TXK3UXKPH3 | Model: MT522KH/A | iOS: 18.7.10 | MAC1: C0:A6:00:6E:94:49 | MAC2: C0:A6:00:5E:9F:3E | IMEI: 35728109391518 (35 728109 391518 4) | 89049032004008882600009541372872 | 8985506082376093481 | 042D4F63144D80018259128565948073FF4A39A9136EC1D2</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>B2C3D4E5-F6A7-4890-9BCD-EF0123456789</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
